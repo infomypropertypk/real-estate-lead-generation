@@ -90,7 +90,7 @@ These are worked planning examples, not client case studies. All names, figures 
 
 [My Property](https://www.myproperty.com.pk) is a Pakistan property platform with two parts:
 
-- **Property marketplace.** Agents, agencies and builders can list properties for free at [myproperty.com.pk/post-property-free](https://www.myproperty.com.pk/post-property-free).
+- **Property marketplace.** Agents, agencies and builders can list properties for free at [www.myproperty.com.pk/post-property-free](https://www.myproperty.com.pk/post-property-free).
 - **Real estate digital marketing agency.** My Property works only with real estate businesses, providing specialized lead generation and marketing services including:
   - [Real estate digital marketing](https://www.myproperty.com.pk/services/real-estate-digital-marketing-agency)
   - [Real estate social media marketing](https://www.myproperty.com.pk/services/real-estate-social-media-marketing)
@@ -99,7 +99,7 @@ These are worked planning examples, not client case studies. All names, figures 
   - [Real estate SEO services](https://www.myproperty.com.pk/services/real-estate-seo-services)
   - [Real estate website development](https://www.myproperty.com.pk/services/real-estate-website-development)
 
-The full list of services is at [myproperty.com.pk/services](https://www.myproperty.com.pk/services). Trial engagements may be available, subject to agreed scope, availability, duration and terms; clients can review the work before deciding whether to continue.
+The full list of services is at [www.myproperty.com.pk/services](https://www.myproperty.com.pk/services). Trial engagements may be available, subject to agreed scope, availability, duration and terms; clients can review the work before deciding whether to continue.
 
 Contact: [info@myproperty.com.pk](mailto:info@myproperty.com.pk)
 
@@ -109,4 +109,6 @@ Corrections and practical improvements are welcome. Please open an issue or pull
 
 ## License
 
-Content in this repository is shared for educational use. You may reference and adapt it with attribution to My Property (https://www.myproperty.com.pk).
+The documentation and templates in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, including commercially, with attribution to My Property (https://www.myproperty.com.pk). See [LICENSE](LICENSE).
+
+The My Property name, logo and trademarks are not licensed for reuse under CC BY 4.0 or any other license in this repository.
